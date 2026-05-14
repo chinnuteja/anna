@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="24" viewBox="0 0 20 24">
+  
+  <defs>
+    <radialGradient id="flame" cx="50%" cy="65%" r="55%">
+      <stop offset="0%" stop-color="#FFE7B0"></stop>
+      <stop offset="55%" stop-color="#F58A1F"></stop>
+      <stop offset="100%" stop-color="#B85042"></stop>
+    </radialGradient>
+  </defs>
+  
+  <path d="M3 17 Q10 22 17 17 L15 19 Q10 21 5 19 Z" fill="#6B4423"></path>
+  
+  <path d="M10 3 Q6 9 7 13 Q7 17 10 17 Q13 17 13 13 Q14 9 10 3 Z" fill="url(#flame)"></path>
+  
+  <ellipse cx="10" cy="14" rx="1" ry="1.6" fill="#FFE7B0" opacity="0.7"></ellipse>
+</svg>
